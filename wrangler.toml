@@ -10,7 +10,7 @@ not_found_handling = "none"
 
 [[kv_namespaces]]
 binding = "WB_KV"
-id = "989b856b364446639a384ea29800d1f9"
+id = "c226bbe780f54605b941f3501813df45"
 
 [triggers]
 crons = ["*/15 * * * *"]
